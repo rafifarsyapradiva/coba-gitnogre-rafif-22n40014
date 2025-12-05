@@ -1,0 +1,13 @@
+# File environment (rahasia)
+.env
+
+# Dependency manager
+/vendor/
+node_modules/
+
+# File bawaan sistem operasi
+.DS_Store
+Thumbs.db
+
+# Konfigurasi editor
+.vscode/
